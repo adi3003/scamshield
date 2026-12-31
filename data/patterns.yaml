@@ -1,0 +1,169 @@
+# Known scam patterns in India. Descriptions are written for this project in plain words.
+# Each pattern points to the official place to report or learn more.
+patterns:
+  - id: electricity_disconnection
+    title_en: Fake electricity disconnection notice
+    title_hi: बिजली कनेक्शन कटने का झूठा मैसेज
+    description: >
+      SMS or WhatsApp says your electricity will be cut tonight because the last bill was not updated,
+      and asks you to call an "officer" on a mobile number or open a link. The caller then asks for a
+      small payment or makes you install a screen-sharing app and empties the bank account.
+      Real power companies send notices from official sender IDs and never ask you to call a personal mobile.
+    keywords: [electricity, bijli, बिजली, power, connection, disconnected, kat, cut, tonight, 9:30, bill, update, officer]
+    advice: Check the bill only in your power company's official app or website. Never call numbers from such messages.
+    source_url: https://cybercrime.gov.in
+
+  - id: kyc_update_bank
+    title_en: Fake bank KYC update
+    title_hi: बैंक KYC अपडेट का झूठा मैसेज
+    description: >
+      Message claims your bank account, card or wallet will be blocked or suspended because KYC or PAN is
+      pending or expired, and gives a link to "update KYC". The link is a fake bank page that steals your
+      login, card details and OTP.
+    keywords: [kyc, pan, update, expired, blocked, suspended, account, bank, wallet, link, verify, khata, band]
+    advice: Banks do not send KYC links by SMS. Update KYC only at the branch or in the official bank app.
+    source_url: https://cybercrime.gov.in
+
+  - id: upi_pin_to_receive
+    title_en: UPI "enter PIN to receive money" trick
+    title_hi: पैसे पाने के लिए UPI PIN डालने का धोखा
+    description: >
+      A buyer, "army officer" or stranger says they are sending you money and asks you to approve a
+      collect request, scan a QR code or enter your UPI PIN to receive it. Entering a UPI PIN always sends
+      money out of your account. You never need a PIN or QR scan to receive money.
+    keywords: [upi, pin, receive, collect, request, qr, scan, payment, olx, buyer, army, accept]
+    advice: You never need to enter your UPI PIN or scan a QR code to receive money. Decline the request.
+    source_url: https://www.npci.org.in
+
+  - id: fake_job_task
+    title_en: Part-time job / online task scam
+    title_hi: पार्ट-टाइम जॉब और ऑनलाइन टास्क का धोखा
+    description: >
+      Offers easy daily income for liking videos, rating hotels or products, or "prepaid tasks" on Telegram.
+      First tasks pay small amounts to build trust, then you are asked to deposit larger sums to unlock
+      bigger tasks and the money is never returned.
+    keywords: [part, time, job, work, home, daily, earn, income, task, like, videos, rating, telegram, salary, prepaid]
+    advice: Real jobs never ask you to pay to start working. Do not deposit money for tasks.
+    source_url: https://cybercrime.gov.in
+
+  - id: digital_arrest
+    title_en: Fake police, CBI or customs "digital arrest"
+    title_hi: नकली पुलिस/CBI "डिजिटल अरेस्ट"
+    description: >
+      Caller or message pretends to be from police, CBI, ED, narcotics, customs or a courier company and says
+      a parcel with drugs or a money-laundering case is linked to your Aadhaar. They keep you on video call,
+      threaten arrest and demand money to "clear your name". Indian agencies do not arrest people over video calls.
+    keywords: [police, cbi, ed, customs, narcotics, parcel, fedex, courier, arrest, warrant, money, laundering, aadhaar, case, video, call]
+    advice: There is no such thing as a digital arrest. Disconnect, and report the number.
+    source_url: https://cybercrime.gov.in
+
+  - id: lottery_prize
+    title_en: Lottery, lucky draw or KBC prize
+    title_hi: लॉटरी, लकी ड्रॉ या KBC इनाम का धोखा
+    description: >
+      Says you won a lottery, lucky draw, car or KBC prize you never entered, and asks you to pay tax,
+      processing or GST charges first to release the prize.
+    keywords: [lottery, winner, won, prize, lucky, draw, kbc, jackpot, congratulations, claim, inaam, इनाम, processing, fee]
+    advice: You cannot win a lottery you never entered. Never pay to claim a prize.
+    source_url: https://cybercrime.gov.in
+
+  - id: fake_delivery_parcel
+    title_en: Fake courier or India Post delivery problem
+    title_hi: कूरियर/डाक डिलीवरी का झूठा मैसेज
+    description: >
+      Says your parcel is held because the address is incomplete and asks you to update it through a link
+      within 12 or 24 hours, often with a tiny "redelivery fee". The page steals card details.
+    keywords: [parcel, package, delivery, india, post, courier, address, incomplete, redelivery, held, warehouse, fee, update]
+    advice: Track parcels only on the official courier website or app by typing the address yourself.
+    source_url: https://cybercrime.gov.in
+
+  - id: remote_access_support
+    title_en: Fake customer care asking for screen-sharing app
+    title_hi: नकली कस्टमर केयर और स्क्रीन-शेयर ऐप
+    description: >
+      A "customer care" number found online or a caller offering a refund asks you to install AnyDesk,
+      TeamViewer, QuickSupport or another remote-access app, then watches your screen while you open banking apps.
+    keywords: [anydesk, teamviewer, quicksupport, rustdesk, screen, share, remote, customer, care, refund, install, app]
+    advice: Never install screen-sharing apps on a stranger's request. Uninstall it and change banking passwords.
+    source_url: https://cybercrime.gov.in
+
+  - id: investment_trading_group
+    title_en: Stock tips or crypto "guaranteed returns" group
+    title_hi: शेयर टिप्स / क्रिप्टो "पक्का मुनाफा" ग्रुप
+    description: >
+      WhatsApp or Telegram group promises guaranteed or very high daily returns from stock tips, IPO allotments
+      or crypto, shows fake profits in a lookalike trading app, and blocks withdrawals until you pay more.
+    keywords: [investment, returns, guaranteed, profit, stock, tips, ipo, crypto, trading, double, money, daily, group, vip]
+    advice: Nobody can guarantee returns. Invest only through SEBI-registered brokers in apps you installed from the official store.
+    source_url: https://sachet.rbi.org.in
+
+  - id: loan_app
+    title_en: Instant loan app trap
+    title_hi: इंस्टेंट लोन ऐप का जाल
+    description: >
+      Offers instant loans without documents through an APK link. The app copies contacts and photos, charges
+      huge hidden fees, and recovery agents harass and threaten your contacts.
+    keywords: [instant, loan, pre-approved, approved, credit, apk, download, documents, cibil, emi, cash]
+    advice: Borrow only from RBI-regulated banks and NBFCs. Never install loan apps from links.
+    source_url: https://sachet.rbi.org.in
+
+  - id: sim_block_trai
+    title_en: Fake TRAI or telecom "number will be blocked"
+    title_hi: TRAI/टेलीकॉम नंबर बंद होने का झूठा कॉल
+    description: >
+      Automated call or SMS claims TRAI or your telecom operator will block your number within two hours
+      because of illegal use, and asks you to press a key or call back. It leads to the digital-arrest script.
+    keywords: [trai, telecom, sim, number, blocked, disconnected, two, hours, press, illegal, mobile]
+    advice: TRAI does not disconnect numbers. Report such calls on Sanchar Saathi (Chakshu).
+    source_url: https://sancharsaathi.gov.in
+
+  - id: wrong_transfer_refund
+    title_en: Sent money "by mistake", please return it
+    title_hi: '"गलती से पैसे भेज दिए, लौटा दो" वाला धोखा'
+    description: >
+      You get a fake credit SMS that looks like a bank alert, followed by a call or message asking you to
+      return the "wrongly sent" money. No money actually arrived.
+    keywords: [mistake, wrongly, sent, return, refund, credited, galti, wapas, please, transfer]
+    advice: Check your balance in the bank app, not the SMS. If money really came by mistake, let the bank reverse it.
+    source_url: https://cybercrime.gov.in
+
+  - id: otp_sharing
+    title_en: Someone asking for your OTP
+    title_hi: OTP माँगने वाला धोखा
+    description: >
+      A caller or message asks you to share an OTP to "verify", "cancel a transaction", "activate a card"
+      or "receive a gift". The OTP actually approves a payment or a login to your account.
+    keywords: [otp, share, tell, code, verify, cancel, activate, confirm, batao, bhejo]
+    advice: Never share an OTP with anyone, including people claiming to be from your bank.
+    source_url: https://cybercrime.gov.in
+
+  - id: fake_traffic_challan
+    title_en: Fake traffic e-challan link or APK
+    title_hi: नकली ट्रैफिक ई-चालान लिंक/APK
+    description: >
+      Message says a traffic challan is pending on your vehicle and asks you to pay through a link or install
+      an "RTO" or "e-challan" APK. The app reads your SMS, including OTPs.
+    keywords: [challan, traffic, rto, vehicle, fine, pending, apk, parivahan, pay, license]
+    advice: Check challans only on the official Parivahan website. Never install APKs sent in messages.
+    source_url: https://cybercrime.gov.in
+
+  - id: income_tax_refund
+    title_en: Fake income tax refund
+    title_hi: इनकम टैक्स रिफंड का झूठा मैसेज
+    description: >
+      Says an income tax refund has been approved and asks you to verify your account number through a link.
+      The site collects bank details and OTPs.
+    keywords: [income, tax, refund, approved, itr, verify, account, credited, department]
+    advice: Refund status is only on the official income tax e-filing portal. The department does not send refund links.
+    source_url: https://cybercrime.gov.in
+
+  - id: family_emergency
+    title_en: Relative in trouble, new number
+    title_hi: रिश्तेदार मुसीबत में है, नया नंबर
+    description: >
+      Message or call from an unknown number claims to be your child, relative or friend who lost their phone
+      or is in an emergency (accident, police, hospital) and needs money urgently. AI voice cloning can make
+      calls sound real.
+    keywords: [papa, mummy, beta, new, number, emergency, accident, hospital, urgent, money, help, lost, phone]
+    advice: Call the person on their old number or ask a question only they would know before sending money.
+    source_url: https://cybercrime.gov.in
