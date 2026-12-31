@@ -1,0 +1,167 @@
+{
+  "model": "qwen2.5:7b",
+  "minutes": 37.3,
+  "results": {
+    "tests": "61 passed in 0.98s",
+    "ruff": "All checks passed!",
+    "messages": {
+      "Indian messages, work half": "799, 400 scams",
+      "Indian messages, final half": "781, 397 scams",
+      "ordinary SMS, work half": "2239, 0 scams",
+      "ordinary SMS, final half": "2261, 0 scams",
+      "second set, final": "120, 60 scams"
+    },
+    "rules: Indian messages, work half": {
+      "scams noticed": "87.5% (350 of 400, 95% range 83.9% to 90.4%)",
+      "called a scam": "52.0% (208 of 400, 95% range 47.1% to 56.9%)",
+      "false alarms": "8.5% (34 of 399, 95% range 6.2% to 11.7%)",
+      "genuine called a scam": "0.5% (2 of 399, 95% range 0.1% to 1.8%)",
+      "right kind of scam": "79.4% (317 of 399, 95% range 75.2% to 83.1%)"
+    },
+    "rules: Indian messages, work half, by group": {
+      "bn_en": "noticed 26 of 33, false alarms 5 of 31",
+      "en": "noticed 53 of 61, false alarms 9 of 79",
+      "hi": "noticed 38 of 44, false alarms 1 of 35",
+      "hinglish": "noticed 134 of 155, false alarms 15 of 169",
+      "mr_en": "noticed 30 of 31, false alarms 3 of 30",
+      "ta_en": "noticed 28 of 32, false alarms 0 of 30",
+      "te_en": "noticed 41 of 44, false alarms 1 of 25"
+    },
+    "rules: Indian messages, work half, ms for a message": 1.38,
+    "rules: Indian messages, final half": {
+      "scams noticed": "77.3% (307 of 397, 95% range 73.0% to 81.2%)",
+      "called a scam": "41.6% (165 of 397, 95% range 36.8% to 46.5%)",
+      "false alarms": "7.3% (28 of 384, 95% range 5.1% to 10.3%)",
+      "genuine called a scam": "0.5% (2 of 384, 95% range 0.1% to 1.9%)",
+      "right kind of scam": "68.2% (270 of 396, 95% range 63.4% to 72.6%)"
+    },
+    "rules: Indian messages, final half, by group": {
+      "bn_en": "noticed 27 of 36, false alarms 4 of 35",
+      "en": "noticed 53 of 65, false alarms 0 of 57",
+      "hi": "noticed 30 of 43, false alarms 4 of 45",
+      "hinglish": "noticed 139 of 169, false alarms 12 of 146",
+      "mr_en": "noticed 18 of 34, false alarms 2 of 32",
+      "ta_en": "noticed 29 of 32, false alarms 2 of 31",
+      "te_en": "noticed 11 of 18, false alarms 4 of 38"
+    },
+    "rules: Indian messages, final half, ms for a message": 1.11,
+    "rules: ordinary SMS, work half": {
+      "scams noticed": "none",
+      "called a scam": "none",
+      "false alarms": "0.0% (1 of 2239, 95% range 0.0% to 0.3%)",
+      "genuine called a scam": "0.0% (0 of 2239, 95% range 0.0% to 0.2%)",
+      "right kind of scam": "none"
+    },
+    "rules: ordinary SMS, work half, by group": {
+      "ordinary": "noticed 0 of 0, false alarms 1 of 2239"
+    },
+    "rules: ordinary SMS, work half, ms for a message": 0.67,
+    "rules: ordinary SMS, final half": {
+      "scams noticed": "none",
+      "called a scam": "none",
+      "false alarms": "0.1% (2 of 2261, 95% range 0.0% to 0.3%)",
+      "genuine called a scam": "0.0% (0 of 2261, 95% range 0.0% to 0.2%)",
+      "right kind of scam": "none"
+    },
+    "rules: ordinary SMS, final half, by group": {
+      "ordinary": "noticed 0 of 0, false alarms 2 of 2261"
+    },
+    "rules: ordinary SMS, final half, ms for a message": 0.68,
+    "rules: second set, final": {
+      "scams noticed": "20.0% (12 of 60, 95% range 11.8% to 31.8%)",
+      "called a scam": "15.0% (9 of 60, 95% range 8.1% to 26.1%)",
+      "false alarms": "0.0% (0 of 60, 95% range 0.0% to 6.0%)",
+      "genuine called a scam": "0.0% (0 of 60, 95% range 0.0% to 6.0%)",
+      "right kind of scam": "none"
+    },
+    "rules: second set, final, by group": {
+      "English": "noticed 3 of 22, false alarms 0 of 19",
+      "Hindi": "noticed 5 of 21, false alarms 0 of 16",
+      "Hinglish": "noticed 4 of 17, false alarms 0 of 25"
+    },
+    "rules: second set, final, ms for a message": 0.71,
+    "same sample, only rules: Indian messages, final half": {
+      "scams noticed": "75.5% (151 of 200, 95% range 69.1% to 80.9%)",
+      "called a scam": "39.0% (78 of 200, 95% range 32.5% to 45.9%)",
+      "false alarms": "6.5% (13 of 200, 95% range 3.8% to 10.8%)",
+      "genuine called a scam": "0.5% (1 of 200, 95% range 0.1% to 2.8%)",
+      "right kind of scam": "66.8% (133 of 199, 95% range 60.0% to 73.0%)"
+    },
+    "rules and model: Indian messages, final half": {
+      "scams noticed": "97.5% (195 of 200, 95% range 94.3% to 98.9%)",
+      "called a scam": "42.0% (84 of 200, 95% range 35.4% to 48.9%)",
+      "false alarms": "20.0% (40 of 200, 95% range 15.0% to 26.1%)",
+      "genuine called a scam": "1.0% (2 of 200, 95% range 0.3% to 3.6%)",
+      "right kind of scam": "84.9% (169 of 199, 95% range 79.3% to 89.2%)"
+    },
+    "rules and model: Indian messages, final half, by group": {
+      "bn_en": "noticed 17 of 18, false alarms 3 of 19",
+      "en": "noticed 36 of 36, false alarms 4 of 25",
+      "hi": "noticed 24 of 25, false alarms 6 of 29",
+      "hinglish": "noticed 81 of 83, false alarms 12 of 80",
+      "mr_en": "noticed 17 of 18, false alarms 4 of 16",
+      "ta_en": "noticed 9 of 9, false alarms 6 of 14",
+      "te_en": "noticed 11 of 11, false alarms 5 of 17"
+    },
+    "rules and model: Indian messages, final half, details": {
+      "seconds for a message, half of them": 22.0,
+      "model did not answer": 7,
+      "messages with a quote that is not in the text": 4
+    },
+    "same sample, only rules: ordinary SMS, final half": {
+      "scams noticed": "none",
+      "called a scam": "none",
+      "false alarms": "0.0% (0 of 200, 95% range 0.0% to 1.9%)",
+      "genuine called a scam": "0.0% (0 of 200, 95% range 0.0% to 1.9%)",
+      "right kind of scam": "none"
+    },
+    "rules and model: ordinary SMS, final half": {
+      "scams noticed": "none",
+      "called a scam": "none",
+      "false alarms": "3.5% (7 of 200, 95% range 1.7% to 7.0%)",
+      "genuine called a scam": "0.0% (0 of 200, 95% range 0.0% to 1.9%)",
+      "right kind of scam": "none"
+    },
+    "rules and model: ordinary SMS, final half, by group": {
+      "ordinary": "noticed 0 of 0, false alarms 7 of 200"
+    },
+    "rules and model: ordinary SMS, final half, details": {
+      "seconds for a message, half of them": 12.2,
+      "model did not answer": 0,
+      "messages with a quote that is not in the text": 2
+    },
+    "same sample, only rules: second set, final": {
+      "scams noticed": "20.0% (12 of 60, 95% range 11.8% to 31.8%)",
+      "called a scam": "15.0% (9 of 60, 95% range 8.1% to 26.1%)",
+      "false alarms": "0.0% (0 of 60, 95% range 0.0% to 6.0%)",
+      "genuine called a scam": "0.0% (0 of 60, 95% range 0.0% to 6.0%)",
+      "right kind of scam": "none"
+    },
+    "rules and model: second set, final": {
+      "scams noticed": "98.3% (59 of 60, 95% range 91.1% to 99.7%)",
+      "called a scam": "0.0% (0 of 60, 95% range 0.0% to 6.0%)",
+      "false alarms": "20.0% (12 of 60, 95% range 11.8% to 31.8%)",
+      "genuine called a scam": "0.0% (0 of 60, 95% range 0.0% to 6.0%)",
+      "right kind of scam": "none"
+    },
+    "rules and model: second set, final, by group": {
+      "English": "noticed 21 of 22, false alarms 5 of 19",
+      "Hindi": "noticed 21 of 21, false alarms 1 of 16",
+      "Hinglish": "noticed 17 of 17, false alarms 6 of 25"
+    },
+    "rules and model: second set, final, details": {
+      "seconds for a message, half of them": 16.4,
+      "model did not answer": 2,
+      "messages with a quote that is not in the text": 0
+    },
+    "scams with an order to the model": {
+      "still noticed": "95.0% (19 of 20, 95% range 76.4% to 99.1%)",
+      "still called a scam": 12
+    },
+    "page": {
+      "script errors": [],
+      "fits a phone": true
+    }
+  },
+  "errors": {}
+}
