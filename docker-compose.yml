@@ -1,0 +1,10 @@
+services:
+  page:
+    build: .
+    env_file: .env
+    ports: ["127.0.0.1:8010:8010"]
+  bot:
+    build: .
+    env_file: .env
+    command: ["python", "main.py", "--bot"]
+    restart: unless-stopped
